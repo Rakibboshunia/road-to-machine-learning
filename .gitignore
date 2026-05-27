@@ -46,7 +46,6 @@ venv.bak/
 # ============================================
 # IDE - Visual Studio Code
 # ============================================
-.vscode/
 *.code-workspace
 
 # ============================================
@@ -171,8 +170,6 @@ results/
 # ============================================
 # Environment Variables
 # ============================================
-.env
-.env.local
 .env.*.local
 *.env
 
@@ -254,3 +251,5 @@ ipython_config.py
 .python-version
 Pipfile.lock
 __pypackages__/
+config.bat
+node_modules
